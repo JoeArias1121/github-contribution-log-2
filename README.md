@@ -1,15 +1,17 @@
-# Contribution [#]: [Issue Title]
+# Contribution [1427]: [upgrade e2e tests]
 
-**Contribution Number:** [1 / 2 / 3]  
-**Student:** [Your Name]  
-**Issue:** [GitHub issue link]  
-**Status:** [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
+**Contribution Number:** [2]  
+**Student:** [Joseph Arias]  
+**Issue:** [[GitHub issue link](https://github.com/kedacore/http-add-on/issues/1427)]  
+**Status:** [Phase I] [In Progress]
 
 ---
 
 ## Why I Chose This Issue
 
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
+I chose this issue because I want to grow my skills with golang and devops/cloud space.
+This project is meant to help people scale their http servers with k8 and I think contributing to a project like this will me build skills I will need in the future.
+The issue I picked to work on is to upgrade e2e tests and would be a valuable experience for me to learn to do that.
 
 ---
 
